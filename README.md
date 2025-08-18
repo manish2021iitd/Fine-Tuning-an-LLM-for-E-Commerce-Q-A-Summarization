@@ -27,6 +27,7 @@ This project fine-tunes an open-source LLM on e-commerce data (product descripti
 
 ## Repository Structure
 
+```
 ecommerce-llm-finetuning/
 ├─ data/
 │  ├─ raw/                 # raw reviews, product descriptions, FAQs
@@ -49,3 +50,4 @@ ecommerce-llm-finetuning/
 ├─ Makefile
 └─ README.md (this file)
 
+```
